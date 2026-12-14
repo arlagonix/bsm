@@ -8,7 +8,6 @@ sections:
     view: section
     catalogs:
       - posts
-      - summaries
   books:
     title: Книги
     view: section

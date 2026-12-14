@@ -1,7 +1,0 @@
-syntax: XML
-lfs:
-  auto: true
-  exclude: []
-title: Пересказы
-style: black
-logo: icon:database:blue

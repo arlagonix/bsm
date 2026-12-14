@@ -8,6 +8,12 @@ sections:
     view: section
     catalogs:
       - posts
+      - summaries
+  books:
+    title: Книги
+    view: section
+    catalogs:
+      - microservices_patterns
   courses:
     title: Курсы
     view: section

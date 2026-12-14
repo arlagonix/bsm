@@ -7,7 +7,7 @@ Context for AI agents working in this repo. Read this before editing.
 `bsm` is a personal knowledge site built with [Gramax](https://github.com/arlagonix/gramax) — markdown/XML-hybrid docs rendered to a static site. Content is largely in Russian; catalog titles/descriptions are in English.
 
 - Repo: https://github.com/arlagonix/bsm.git
-- Site: https://arlagonix.github.io/bsm (deploys from `gh-pages` branch via GitHub Actions; push to `master` first)
+- Site: https://arlagonix.github.io/bsm (deployed to `gh-pages` branch manually via `npm run deploy` — there are NO GitHub Actions workflows; pushing to `master` does NOT update the site)
 - Branch: `master`
 
 ## Layout
@@ -70,5 +70,7 @@ Catalog images were optimized in commit `d69a12d` (Nov 28). `logo.png` (38 KB) s
 
 1. `git status` + review diff
 2. `git add -A && git commit -m "..."` (descriptive message)
-3. `git push origin master`
-4. Site auto-deploys to gh-pages; mention it to the user.
+3. `npm run deploy` — builds the site and pushes `build/` to `gh-pages` (this is what actually updates the live site)
+4. `git push origin master`
+
+Note: Gramax build FAILS on empty catalogs ("This is an empty catalog") — every catalog in `workspace.yaml` must contain at least one markdown page.

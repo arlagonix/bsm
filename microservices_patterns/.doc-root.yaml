@@ -1,0 +1,8 @@
+syntax: XML
+lfs:
+  auto: true
+  exclude: []
+title: Microservices Patterns
+description: Chris Richardson
+style: red
+logo: logo.png
